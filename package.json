@@ -1,0 +1,23 @@
+{
+  "name": "expert-at-the-card-table",
+  "private": true,
+  "type": "module",
+  "description": "Expert at the Card Table by S.W. Erdnase",
+  "devDependencies": {
+    "@nolebase/markdown-it-bi-directional-links": "^2.21.1",
+    "@types/markdown-it-footnote": "^3.0.4",
+    "@types/node": "^22.20.8",
+    "markdown-it-footnote": "^4.1.0",
+    "vitepress": "^1.6.4"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "medium-zoom": "^1.1.2",
+    "vue": "^3.5.48"
+  }
+}
