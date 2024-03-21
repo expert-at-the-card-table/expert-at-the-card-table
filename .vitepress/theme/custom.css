@@ -82,3 +82,12 @@ footer .copyright {
         max-width: none !important;
     }
 }
+
+.VPDocAsideOutline .outline-link,
+.VPLocalNavOutlineDropdown .outline-link {
+    white-space: normal !important;
+    overflow: visible !important;
+    line-height: 1.5;
+    padding-block: 0.2rem;
+    overflow-wrap: break-word;
+}
