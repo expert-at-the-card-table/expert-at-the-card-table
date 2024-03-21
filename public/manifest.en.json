@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "scope": "/",
+  "name": "Expert at the Card Table by S.W. Erdnase",
+  "display": "standalone",
+  "start_url": "/",
+  "short_name": "Expert at the Card Table",
+  "theme_color": "#22863A",
+  "description": "Embracing the whole Calendar of Sleights that are Employed by the Gambler and Conjurer, describing with detail and illustration every known expedient, manoeuvre and stratagem of the Expert Card Handler, with over one hundred drawings from life by M. D. Smith",
+  "background_color": "#22863A",
+  "display_override": [
+    "window-controls-overlay"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "icons": [
+    {
+      "src": "/book.avif",
+      "sizes": "any",
+      "type": "image/avif"
+    }
+  ],
+  "dir": "ltr",
+  "lang": "en-US",
+  "categories": [
+    "books",
+    "education"
+  ]
+}

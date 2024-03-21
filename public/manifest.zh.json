@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "scope": "/",
+  "name": "纸牌圣经 | Expert at the Card Table",
+  "display": "standalone",
+  "start_url": "/",
+  "short_name": "纸牌圣经",
+  "theme_color": "#22863A",
+  "description": "涵盖了老千与魔术师所用的全套纸牌手法，详尽描述并配图说明了纸牌高手所知的每一种应变之法、操作技巧与谋略，并附有一百余幅由 M. D. Smith 根据真实场景绘制的插图。",
+  "background_color": "#22863A",
+  "display_override": [
+    "window-controls-overlay"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "icons": [
+    {
+      "src": "/book.avif",
+      "sizes": "any",
+      "type": "image/avif"
+    }
+  ],
+  "dir": "ltr",
+  "lang": "zh-CN",
+  "categories": [
+    "books",
+    "education"
+  ]
+}
