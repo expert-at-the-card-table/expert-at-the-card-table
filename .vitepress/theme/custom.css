@@ -1,0 +1,84 @@
+:root {
+    --vp-c-brand-1: #22863A;
+    --vp-c-brand-2: #1f6b44;
+    --vp-c-brand-3: #22863A;
+}
+
+* {
+    -webkit-touch-callout: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.main .figure {
+    max-width: 65%;
+}
+
+footer .copyright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.dark .figure, .dark .copyright img {
+    filter: invert(100%);
+}
+
+.medium-zoom-overlay {
+    z-index: 100;
+}
+
+.medium-zoom-overlay ~ img {
+    z-index: 101;
+}
+
+.medium-zoom--opened .medium-zoom-overlay {
+    opacity: 0.92 !important;
+}
+
+@font-face {
+    font-family: "acorn";
+    src: url('/fonts/acorn.woff2') format('woff2'),
+    url('/fonts/acorn.woff') format('woff'),
+    url('/fonts/acorn.ttf') format('truetype');
+}
+
+[class^="acorn-"], [class*=" acorn-"] {
+    font-family: 'acorn', serif !important;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: normal;
+}
+
+.acorn-acorn:before {
+    content: "\ea01";
+}
+
+.VPSocialLink > .vpi-simple-icons-kofi {
+    background-color: #ff6433 !important;
+}
+
+.VPSocialLink > .vpi-simple-icons-paypal {
+    background-color: #003087 !important;
+}
+
+.main .vp-doc .footnotes {
+    margin-top: 2em;
+}
+
+@media (min-width: 60rem) {
+    .VPNavBar.has-sidebar .title {
+        min-width: auto;
+        max-width: none;
+    }
+
+    .VPNavBarTitle.has-sidebar {
+        max-width: none !important;
+    }
+}
