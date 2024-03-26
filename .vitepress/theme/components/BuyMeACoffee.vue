@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {VPImage} from 'vitepress/theme'
+import {VPImage} from 'vitepress/theme-without-fonts'
 
 const links = [
   {href: 'https://ko-fi.com/noob_coder', src: '/kofi6.webp', alt: 'Buy me a coffee'},

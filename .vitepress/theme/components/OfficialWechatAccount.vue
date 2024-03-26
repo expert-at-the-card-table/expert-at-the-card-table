@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {VPImage} from 'vitepress/theme'
+import {VPImage} from 'vitepress/theme-without-fonts'
 
 const wechatImg = {
   dark: '/wechat/qrcode-white.png',

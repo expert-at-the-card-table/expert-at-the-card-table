@@ -1,5 +1,5 @@
 // .vitepress/theme/index.ts
-import DefaultTheme from 'vitepress/theme'
+import DefaultTheme from 'vitepress/theme-without-fonts'
 import './custom.css'
 import Layout from './Layout.vue'
 import type {Theme} from 'vitepress'
