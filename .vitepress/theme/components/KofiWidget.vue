@@ -13,6 +13,8 @@ let loaded = false
 
 const isVisible = () => lang.value.startsWith('en') && (mediaQuery?.matches ?? false)
 
+const brandColor = () => getComputedStyle(document.documentElement).getPropertyValue('--vp-c-brand-1').trim()
+
 const setVisible = (visible: boolean) => {
   injectedNodes.forEach((node) => {
     if (node instanceof HTMLElement) node.style.display = visible ? '' : 'none'
@@ -49,7 +51,7 @@ const sync = () => {
     window.kofiWidgetOverlay?.draw('noob_coder', {
       'type': 'floating-chat',
       'floating-chat.donateButton.text': 'Support Us',
-      'floating-chat.donateButton.background-color': '#5cb85c',
+      'floating-chat.donateButton.background-color': brandColor(),
       'floating-chat.donateButton.text-color': '#fff',
     })
     captureInjected(before)
