@@ -100,19 +100,6 @@ export const en = defineConfig({
     titleTemplate: `:title | ${SITE_NAME.en}`,
     description: 'Artifice, ruse, and subterfuge at the card table : a treatise on the science and art of manipulating cards',
     themeConfig: {
-        socialLinks: [
-            GITHUB_SOCIAL_LINK,
-            {
-                icon: 'kofi',
-                link: 'https://ko-fi.com/noob_coder',
-                ariaLabel: 'Buy me a coffee',
-            },
-            {
-                icon: 'paypal',
-                link: 'https://paypal.me/runoobcoder',
-                ariaLabel: 'PayPal Donate',
-            },
-        ],
         nav: [
             {
                 text: '<i class="acorn-acorn"></i>',
@@ -138,7 +125,6 @@ export const en = defineConfig({
                 activeMatch: enPath('card-tricks/'),
             },
         ],
-
         sidebar: [
             {text: 'Home', link: enPath('')},
             {text: 'Preface', link: enPath('preface')},
@@ -160,7 +146,19 @@ export const en = defineConfig({
             },
             {text: 'References', link: enPath('references')},
         ],
-
+        socialLinks: [
+            GITHUB_SOCIAL_LINK,
+            {
+                icon: 'kofi',
+                link: 'https://ko-fi.com/noob_coder',
+                ariaLabel: 'Buy me a coffee',
+            },
+            {
+                icon: 'paypal',
+                link: 'https://paypal.me/runoobcoder',
+                ariaLabel: 'PayPal Donate',
+            },
+        ],
         footer: {
             message: 'STUDY AND REFERENCE FOR MAGICIANS AND ENTHUSIASTS ONLY',
         },
