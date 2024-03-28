@@ -25,6 +25,11 @@ footer .copyright {
     justify-content: center;
 }
 
+.VPFooter .message,
+.VPFooter .copyright {
+    font-weight: bold;
+}
+
 .dark .figure, .dark .copyright img {
     filter: invert(100%);
 }
