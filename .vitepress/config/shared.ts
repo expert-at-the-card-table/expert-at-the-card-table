@@ -40,7 +40,7 @@ export const shared = defineConfig({
                 detailedView: 'auto',
             }
         },
-        externalLinkIcon: true,
+        externalLinkIcon: false,
     },
     srcExclude: ['README.md'],
     cleanUrls: true,
