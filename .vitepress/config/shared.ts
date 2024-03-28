@@ -11,12 +11,6 @@ export const GITHUB_SOCIAL_LINK = {
 export const shared = defineConfig({
     title: 'Expert at the Card Table',
     description: "Artifice, ruse, and subterfuge at the card table : a treatise on the science and art of manipulating cards",
-    srcExclude: ['README.md'],
-    rewrites,
-    buildEnd,
-    sitemap: {
-        hostname: SITE_HOSTNAME,
-    },
     // og:* 等逐页元数据统一由 seo.ts 的 enhanceSeo 注入，这里只放全站固定标签
     /* prettier-ignore */
     head: [
@@ -32,7 +26,6 @@ export const shared = defineConfig({
         ['meta', {name: 'apple-mobile-web-app-status-bar-style', content: 'default'}],
         ['meta', {property: 'og:author', content: 'S.W. Erdnase'}],
     ],
-
     themeConfig: {
         logo: '/book.avif',
         outline: {
@@ -47,5 +40,13 @@ export const shared = defineConfig({
                 detailedView: 'auto',
             }
         },
+        externalLinkIcon: true,
     },
+    srcExclude: ['README.md'],
+    cleanUrls: true,
+    rewrites,
+    sitemap: {
+        hostname: SITE_HOSTNAME,
+    },
+    buildEnd,
 })
