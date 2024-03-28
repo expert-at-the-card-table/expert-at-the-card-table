@@ -6,7 +6,7 @@ titleTemplate: ':title'
 hero:
   name: Expert at the Card Table <span><i class="acorn-acorn"></i> <i class="acorn-acorn"></i></span>
   text: S.W. Erdnase
-  tagline: A Treatise on the Science and Art of Manipulating Cards
+  tagline: "Artifice, ruse, and subterfuge at the card table : a treatise on the science and art of manipulating cards"
   image:
     src: /book.avif
     alt: Expert at the Card Table by S.W. Erdnase
