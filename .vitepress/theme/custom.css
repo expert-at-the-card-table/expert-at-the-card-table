@@ -65,6 +65,10 @@ footer .copyright {
     content: "\ea01";
 }
 
+.VPNavMenu [class^="acorn-"] {
+    font-size: 1.5em;
+}
+
 .VPSocialLink > .vpi-simple-icons-kofi {
     background-color: #ff6433 !important;
 }
