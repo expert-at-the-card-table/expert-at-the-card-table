@@ -7,6 +7,7 @@ title: Shifts
 [[toc]]
 
 ## Single Handed Shift
+
 This is known to conjurers as the "Charlies Pass," and we presume was invented by the famous magician of that name.
 
 <center><img class="figure" src="/fig/65.svg" alt="Fig. 65"></center>
@@ -18,6 +19,7 @@ Hold the deck in the left hand face down, between the thumb tip at one side and 
 The little finger held at the middle of the end is of great assistance in this shift, giving better control of both portions, and enabling the performer to hold the deck much nearer a vertical position. The shift is invariably made with a slight swing, or up and down motion of the hand. It can be executed very rapidly, and is the favorite one handed shift with most experts. It is usually employed to receive and bring a selected card to the top. As the performer extends the deck to have the selected card returned, he raises the upper portion with the tip of the thumb, and the selected card is naturally placed in the opening. In this position the shift is half made, the condition being the same as when the first movement of dropping the lower portion into the palm takes place. The performer now with an up or down motion, or swing towards the person, tilts up the lower portion with the first finger and the shift is made, bringing the selected card to the top to be disposed of as desired.
 
 ## The Longitudinal Shift
+
 This shift, for which we have to thank no one, is given a very long name, but the reader who is interested sufficiently to practice the process, will find it a very short shift and comparatively an easy one.
 
 <center><img class="figure" src="/fig/67.svg" alt="Fig. 67"></center>
@@ -71,6 +73,7 @@ When the shift is mastered the entire action is accomplished by a pressure in op
 The shift may be made with the right hand almost entirely covering the deck, but this alters the whole character and aim of the process, the main endeavor is to make it as open and free from concealment as possible.
 
 ## The Diagonal Palm-Shift
+
 The plan of having one or several selected cards inserted in the deck, then forcing them through slightly diagonally, and twisting them out to the top or bottom, is well known to most conjurers, and by some is treated as a blind shuffle. That the process is not satisfactory is seen by the fact that it is seldom or never employed, and but rarely even mentioned in any list of card sleights. Our efforts to improve, or rather to combine the first part of this manoeuvre with a process for palming the inserted cards, instead of placing them on top or bottom of the deck, is shown in the following description. The action is silent, rapid, undetectable if well performed, and takes place under the ordinary movement of passing the deck to be shuffled.
 
 Hold the deck in the left hand, by sides, between the first joints of thumb, and second, third and little fingers, first finger curled up at bottom. Allow spectator to insert selected card in outer end of deck, pushing it in until about half an inch only protrudes. Now bring the right hand over deck with the little finger at side corner of protruding card, second and third fingers at middle of end, and first finger close to end corner, and the thumb close to the inner end corner of the deck. Apparently push the card straight home, but really push the protruding end with the right little finger, about quarter of an inch to the left, so that the right first finger can push the tilted corner down the side of the deck, the card moving slightly diagonally, and the opposite corner just grazing the right thumb, and protruding about three-quarters of an inch. The left third and little fingers are released sufficiently to allow the card to protrude at the side. The left thumb now takes the place of the right first finger, pushing the corner flush with side of deck. ( See Fig. 74.)

@@ -24,6 +24,7 @@ If this position is properly taken the right hand holds the lower packet and the
 The left thumb aids the two packets to clear each other by pressing down on the side of the under packet, so as to tilt up the opposite side as the upper packet is drawn off. The under packet being held by only one finger and thumb, can be tilted as though it worked on a swivel at each end, and the right fingers may retain their relative positions throughout. Most teachers advise assisting the action by having the fingers of the right hand pull up on the lower packet, but we believe the blind is much more perfect if there is not the least change in the attitude of the right fingers during or immediately after the shift. The packets can be reversed like a flash, and without the least noise, but it requires considerable practice to accomplish the feat perfectly. The positions must be accurately secured and the action performed slowly until accustomed to the movements.
 
 ## The Erdnase Shift-One Hand
+
 The following method is the outcome of persistent effort to devise a shift that may be employed with the greatest probability of success at the card table. It is vastly superior for this purpose, because the action takes place before the right hand seizes the deck, and just as it is about to do so, thereby covering naturally and actually performing the work before the action is anticipated. It is extremely rapid and noiseless, and the two packets pass through the least possible space in changing their position. The drawback is the extreme difficulty in mastering it perfectly. Many hours of incessant practice must be spent to acquire the requisite amount of skill; but it must be remembered if feats at card-handling could be attained for the asking there would be little in such performance to interest or profit any one.
 
 <span style="display: flex; align-items: center; justify-content: center;"><img class="figure" src="/fig/52.svg" alt="Fig. 52"><img class="figure" src="/fig/53.svg" alt="Fig. 53"></span>
@@ -41,6 +42,7 @@ Of course, in performing this shift at the card table the right hand is brought 
 The amateur who does not wish to spend the time necessary to perfect himself in this very difficult one-handed shift, may obtain nearly the same result by adopting the following method, which is performed with both hands and is very much easier.
 
 ## Erdnase Shift-Two Hands
+
 Hold the deck in the left hand as described in the one-hand shift. except that the first finger is curled up against the bottom and the third finger is held against the side. Now bring the right hand over the deck, the fingers held close together but in easy position, and insert the tip of the little finger in the break at side close to outer corner, just sufficiently to press down on corner of the under packet.
 
 <center><img class="figure" src="/fig/55.svg" alt="Fig. 55"></center>

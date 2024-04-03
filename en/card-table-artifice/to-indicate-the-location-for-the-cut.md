@@ -9,6 +9,7 @@ title: To Indicate the Location for the Cut
 While on the subject of cuts, we shall consider the various methods by which a true cut can be made by an ally, and still leave the complete stock intact. The dealer prepares for this by making an extra cut when his shuffle is completed, and indicates by one of the following methods the point at which he wishes his ally to reverse his last action, by making a true cut.
 
 ## This is located by the Crimp
+
 When using the hand shuffle make an extra under cut of about half the deck, and when throwing the under packet on top shift the right hand slightly inwards and form an in-jog, the left little finger helping to hold the location between the two packets. Then turn the left hand slightly downwards, bringing the right hand over on top of the deck, and seize the ends between thumb and second and third fingers, apparently to square up.
 
 <center><img class="figure" src="/fig/17.svg" alt="Fig. 17"></center>
@@ -34,10 +35,11 @@ When using the hand-shuffle change the position slightly so that the four finger
 The action of both players must be rapid and careless in appearance, but not hurried. The irregularity of the side edges made necessary by the jog does not attract attention or expose the ruse, as in ordinary play the deck is rarely perfectly square when given to cut.
 
 ## This is located by the crimp
+
 When the riffle is used, the crimp is put in by first concaving the whole deck. This is a natural procedure, as the cards have a tendency to get convex, and it is quite customary for the players to straighten them up. By drawing the deck to the edge of the table the concave tendency can be put in the whole deck first, then as the extra cut is made a convex crimp can be put in the under part by pressing it quickly downwards with right thumb against the table edge as it is drawn out. The ally cuts by the ends.
 
-
 ## This is located by the jog
+
 Perhaps the best manner of locating the cut when the riffle is used, is to jog the top card by pushing it slightly over the right-hand end, with the left first finger. Then make the extra cut with the right hand, throwing the under portion on top, and squaring up at sides and left-hand end only. The deck is passed to the ally by the sides with the right hand, which conceals the jogged card. The ally cuts by the ends, his thumb easily locating the jog, and seizing the packet above it.
 
 The particular manner in which the dealer forms the crimp, or jog, to locate the cut, matters little if it is done in a natural manner and without attracting attention. But a single irregular movement, or a moment’s hesitation, may ruin the play. Hence, however simple and easy the particular action may be, the execution should be carefully planned and practiced beforehand, and when put into effect should be performed almost mechanically. For these reasons we have devoted much space to many details that may at first appear of little moment.

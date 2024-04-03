@@ -28,7 +28,6 @@ To crimp the corner, pick up the ace with the second finger and thumb of right h
 
 The process of turning and reversing the corners requires as much skill and cleverness as making the throw. All details of the game should be perfected before it is attempted in company, and nothing but careful practice before a mirror will enable an amateur to perform the action in anything like a satisfactory manner. But there is not a single card feat in the whole calendar that will give as good returns for the amount of practice required, or that will mystify as greatly, or cause as much amusement, or bear so much repetition, as this little game; and for these reasons we believe it worthy of unstinted effort to master thoroughly.
 
-
 ## Mexican Three Card Monte
 
 When the game is played in the following manner the better has no possible chance to win, and yet it appears simpler and easier than the other. An entirely different subterfuge is employed by the dealer. The three cards are left perfectly flat. Sometimes the four corners are turned the very least upwards, merely enough to allow one card to be slipped under the other when lying face down on the table, but the bend is not necessary.

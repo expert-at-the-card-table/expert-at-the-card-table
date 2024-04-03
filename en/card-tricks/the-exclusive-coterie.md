@@ -5,12 +5,15 @@ title: The Exclusive Coterie
 # The Exclusive Coterie
 
 ## In Effect.
+
 The four Queens are selected and laid face down in a row on the table. Three indifferent cards are placed on each Queen. Now the company selects one of the four packets, and it is found to consist of the four Queens only.
 
 ## Sleights.
+
 [Palm](../card-table-artifice/erdnase-system-of-palming) and [Shift](../card-table-artifice/shifts).
 
 ## Patter and Execution.
+
 "Ladies and gentlemen, I shall endeavor to illustrate, with the aid of this ordinary deck of cards, how futile are the efforts of plebeians to break into that select circle of society known as the Beau- monde, and especially how such entree is prevented by the polite but frigid exclusiveness of its gentler members.
 
 "We shall assume that it is the occasion of a public reception, our table the hall, our deck the common herd, and we may fittingly select the four Queens as representing the feminine portion of the Smart Set." (Lay four Queens face down on table.) "Will some one now kindly see that there are no more Queens in the deck." (Hand deck for inspection.) "There are no more Queens in the deck? Thanks!" (Take deck back.) "But are we all quite sure that the cards on the table are the four Queens? Please examine them." (Hand them to one of the company, and now secretly palm three cards in right hand.) "They are the four Queens? Kindly place them on the deck." (Extend deck in left hand and when Queens are placed on top secretly place palmed cards on top of them.) "Now, as our table is supposed to be the scene of this grand function, we shall station those four particularly exclusive ladies at different points in the room" ( lay out the first three top cards face down), giving her majesty the Queen of" (hesitate and carelessly turn Queen face up apparently to see the suit, and allow the company to see it also, then name the suit), "the post of honor near the entrance." (Lay first Queen on the table and make a shift, holding location of other three Queens.) "Now, as would naturally be the case, we shall besiege these high strung patrician ladies with attentions from the lower orders, which the rest of the deck represents, by first surrounding her majesty on the right with three cards from the top" (lay three cards on first table card), "and to show no partiality we shall cut the deck haphazard, and plague our second liege lady with three of the first presumptuous plebeians we may find there" (cut off small packet and place three cards on second table card), "And though the proximity or even notice of any of these common persons are equally abhorrent to our grand dames we shall treat them all alike by again cutting and surrounding her majesty at the entrance with three more rank outsiders" (this time cut to location of shift, and place the three Queens on table Queen), "And permit three more from the bottom who have been least crowding and therefore more deserving to proffer their homage to the other fair one." (Lay three bottom cards on the other table card.)

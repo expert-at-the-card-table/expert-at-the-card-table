@@ -2,7 +2,6 @@
 title: Blind Shuffles
 ---
 
-
 # Blind Shuffles
 
 The objects of blind shuffling are to retain a top stock, i. e., to retain in the same order the upper portion of the deck which has been prearranged for dealing’ or to retain a bottom stock, which usually consists of certain desired cards placed together at the bottom, to be taken from that position at will, during the deal, by bottom dealing; or to retain the whole deck in a certain order, which is rarely attempted, though quite possible. Under the respective headings of "[Stocking](../erdnase-system-of-stock-shuffling)," and "[Culling](../erdnase-system-of-palming)," it will be learned how the blind shuffle runs up the cards in any desired order, and gathers certain cards from any position to the bottom; but the several methods of retaining the top and bottom stocks are treated separately.
@@ -10,6 +9,7 @@ The objects of blind shuffling are to retain a top stock, i. e., to retain in th
 [[toc]]
 
 ## To Retain Top Stock
+
 Under cut about half deck, in-jog first card and shuffle off. Under cut to in-jog and throw on top.
 
 This is the very simplest form of the blind shuffle and leaves the upper portion of the deck in the same order. The shuffle may be continued ad libitum.
@@ -23,6 +23,7 @@ Hold the deck in the manner described for the Shuffle. Seize about half the deck
 The weak point about the foregoing blind is that the last movement is a throw, or under cut, and it may be noticed that only part of the deck is actually shuffled. This objection is entirely overcome by the use of the break, which is illustrated in the following blind shuffle.
 
 ## To Retain Top Stock and Shuffle Whole Deck
+
 Under cut about three-quarters of deck, in-jog first card and shuffle off. Under cut again about three- quarters of deck, forming break at in-jog (see Fig. 3), shuffle off to break and throw balance on top. This blind apparently shuffles the entire deck, but really leaves the top portion in the original order.
 
 <center><img class="figure" src="/fig/3.svg" alt="Fig. 3"></center>
@@ -31,8 +32,8 @@ There should be no difficulty in forming the break. The right thumb presses slig
 
 When shuffling off to the break, the right hand holds the cards firmly and the right thumb gives the warning by the sense of touch when the break is reached. If desired, the right hand may shuffle off, quite carelessly, several cards at a time, and throw the last lot up to the break, by slightly decreasing the pressure on the ends. Above all, a uniformity of time and action must be maintained, though it is not at all essential to the blind to shuffle rapidly.
 
-
 ## To Retain the Bottom Stock and Shuffle Whole Deck
+
 Under cut about three-quarters of the deck and shuffle off about two-thirds, then in-jog one card and throw balance on top. Under cut to and include in-jog card (see Fig. 4), and shuffle off.
 
 <center><img class="figure" src="/fig/4.svg" alt="Fig. 4"></center>
@@ -44,4 +45,3 @@ When a jog is formed during the process of any shuffle, and the right hand is sh
 As blind shuffles for retaining the whole deck in its original order are never practiced at the card table, and are only adapted to conjuring purposes, the methods will be found fully explained in the second part of this work.
 
 The foregoing shuffles are simple and easy, and when perfectly performed, absolutely indistinguishable from the true.
-

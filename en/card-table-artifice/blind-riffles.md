@@ -8,8 +8,8 @@ title: Blind Riffles
 
 The riffle, i. e., shuffling the cards on the table by springing the ends of two packets into each other, is by far the more prevalent method in use among regular card players. The possibilities of the riffle, for all practical purposes at the card table, are limited to retaining the top or bottom stock; but in these respects it is quite equal to the hand shuffle as a blind, and the apparent process of thoroughly mixing the cards may be indulged in to any extent without disturbing the order of the top or bottom portion, as the case may be. The order may be arranged to a very limited extent, but the expert who uses the riffle cares little for stocking. His usual procedure is to place the desired cards at the bottom and retain them there. However, if the opportunity has occurred for arranging a top stock, it can be retained during the riffle just as easily. A blind cut should always be alternated with each, or every second riffle.
 
-
 ## To Retain the Top Stock
+
 <center><img class="figure" src="/fig/5.svg" alt="Fig. 5"></center>
 
 Upper cut about half the deck with right hand, place two packets end to end on the table in the usual position for riffling. Seize both packets at sides close to adjoining ends between the third finger and thumb of each hand, and rest the hands on the outer ends of packets. Raise the thumb corners, and at the same moment in-jog the top card of the left-hand packet by drawing it in a little over the left thumb, with the first finger of the left hand. The first and second fingers of the left hand conceal both the jog and the action. (See Fig. 5.) Then begin to release, and spring or riffle into each other the ends of the lower cards with both thumbs, but more rapidly with the left thumb, so that the left packet, with the exception of the top card (which is retained on top of the left thumb) will have been riffled in before the right thumb has released the cards of the top stock. Continue the action with the right thumb until all are released, then release last card held by the left thumb. (See Fig. 6.)
@@ -25,6 +25,7 @@ This riffle, though requiring considerable explanation, is quite simple, and as 
 But, as intimated, to retain the top stock in the riffle is the exception. In most instances, when the blind is used, it is to retain the bottom stock, and that process which is next described, is even simpler and easier of execution, and more perfect in deception.
 
 ## To Retain the Bottom Stock
+
 Upper cut about half deck with right hand and place the two packets end to end in position for riffle. Seize both packets at sides close to adjoining ends between second finger and thumb of each hand, the third and little fingers curled in, with the first joints resting on top of packets. Raise thumb corners and release bottom stock; first with left thumb, then continue action with both thumbs until all cards are riffled in. (See Fig. 8.) Push both packets together in the ordinary manner and square up.
 
 <center><img class="figure" src="/fig/8.svg" alt="Fig. 8"></center>

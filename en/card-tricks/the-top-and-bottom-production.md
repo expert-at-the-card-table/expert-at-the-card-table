@@ -5,12 +5,15 @@ title: The Top and Bottom Production
 # The Top and Bottom Production
 
 ## In Effect.
+
 Four persons freely select two cards each. All are restored to the deck, which is thoroughly shuffled. The top and bottom cards are now shown not to be any of those selected. The performer then causes the several pairs to instantly appear at top and bottom as called for.
 
 ## Sleights.
+
 [Two-Handed Shift](../card-table-artifice/shifts#two-handed-shift), [Palm](../card-table-artifice/erdnase-system-of-palming) and [Blind Shuffle](../card-table-artifice/erdnase-system-of-blind-shuffles/blind-shuffles).
 
 ## Execution and Patter.
+
 "Ladies and Gentlemen: For the purpose of this experiment, I shall request several individuals in the company to each select two cards. I wish you to take particular note of those you draw so that you will know them again." (Allow four persons, whom we shall call A., B., C. and D., to freely select two cards each. When all are selected, take them back in the reverse order saying to D.) "Will you kindly place your two in the deck?" (When this is done, shift, palm off, and hand deck to be shuffled. Take back deck, replace palmed cards on top, turn to C.) "Please place your two in the middle." (Shift without closing two packets, appearing as a simple cut, and have C.’s cards now placed on D.’s. Again shift to top, and execute blind shuffle, jogging first card, and leaving selected cards in the middle. Now cut to, and include jog card, and have B.’s cards placed on first two pairs. Repeat the action taken last and have A.’ cards replaced in same manner, then shift and blind shuffle, and run three extra cards on top of the four pairs which are now on top of the pack.)
 
 "Now, ladies and gentlemen, we have had eight cards selected by four of you, and all have been thoroughly shuffled in the deck. It is needless to say that I do not know which cards were selected, or that I have no idea where they are. However, we shall look at those near the top and bottom to see if any are in that position.

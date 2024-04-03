@@ -5,9 +5,11 @@ title: A Mind-Reading Trick
 # A Mind-Reading Trick
 
 ## Sleights.
+
 [Stock Shuffle](../card-table-artifice/stock-shuffle).
 
 ## Execution and Patter.
+
 > "Ladies and Gentlemen, I shall next attempt an experiment in mind-reading, and though I do not claim to be an adept in the art, I have managed to obtain an understanding of its fundamental principles, and I shall endeavor to demonstrate that under favorable conditions I can actually read the thought that is most prominent in the mind of a willing subject. I wish some gentleman in the audience who is desirous of giving my ability a fair and impartial test, to take this deck of cards in his own hands and select any four he may wish for the purpose of my experiment."
 
 (Give deck to spectator, who selects four cards at will, and take back deck.)

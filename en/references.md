@@ -6,7 +6,6 @@ title: Reference
 
 [[toc]]
 
-
 ## Book & Website
 
 [The Expert at the Card Table](https://www.heartsandnines.com/wp-content/uploads/2016/10/Expert-at-the-Card-Table-pdf.pdf) <Badge type="info" text="PDF" />
@@ -25,7 +24,6 @@ Annotated Erdnase by Darwin Ortiz
 
 [Artifice, Ruse, and Subterfuge. The Expert at the Card Table Graphic Novel](https://www.amazon.com/Artifice-Subterfuge-Expert-Table-Graphic/dp/0997892781/) <Badge type="info" text="Graphic Novel" />
 
-
 ## Wiki & Article
 
 [The Expert at the Card Table](https://www.geniimagazine.com/wiki/index.php?title=Expert_at_the_Card_Table) <Badge type="info" text="Genii Magazine" />
@@ -38,7 +36,6 @@ Annotated Erdnase by Darwin Ortiz
 
 [Erdnase](https://www.geniimagazine.com/magicpedia/Erdnase) <Badge type="info" text="Magic Pedia" />
 
-
 [The Man Who Was Erdnase by Barton Whaley & Martin Gardner & Jeff Busby](https://www.lybrary.com/the-man-who-was-erdnase-p-924114.html)
 
 [Artifice, Ruse & Erdnase by Hurt McDermott](https://www.lybrary.com/artifice-ruse-erdnase-p-151122.html)
@@ -47,7 +44,6 @@ Annotated Erdnase by Darwin Ortiz
 
 [S.W. Erdnase and W.E. Sanders — Textual Analysis
 By Bob Coyne](https://www.cs.columbia.edu/~coyne/erdnase-sanders-use-of-language.html)
-
 
 ## Documentary & Movie
 
@@ -62,7 +58,6 @@ By Bob Coyne](https://www.cs.columbia.edu/~coyne/erdnase-sanders-use-of-language
 [纪录片预告：牌桌上的高手](https://www.bilibili.com/video/BV1cN19YuEpB) <Badge type="info" text="bilibili" />
 
 [纪录片正片：牌桌上的高手](https://v.youku.com/v_show/id_XNjQzMzY2MjQ1Mg==.html) <Badge type="info" text="优酷 逸想映画" />
-
 
 ## Playing Cards
 

@@ -9,11 +9,13 @@ title: Changes
 Under this general heading we shall describe several of the best methods known for secretly exchanging one or several cards separated from the pack, for others in the pack or held in the other hand.
 
 ## The Top Change
+
 <center><img class="figure" src="/fig/80.svg" alt="Fig. 80"></center>
 
 Hold the deck in the left hand crosswise, face down, the thumb resting across the top. Hold the card to be exchanged in the right hand between the thumb and first fingertips, thumb on top finger under. Now the hands are brought together for an instant by an easy swing, both hands moving in the same general direction but one hand faster than the other. As they meet the left thumb pushes the top card slightly over the side, the right hand places its card on top and clips the protruding card between the tips of the first and second fingers, carrying it off (see Fig. 80), the left thumb retaining the now top card and sliding it back into position on the deck. In theory it seems that this action will be very easily noticed. In practice, if cleverly performed, it is almost impossible to detect. The general movement or swing of the hands is not stopped when the exchange is made but continued until they are separated again by some little distance, and the swing should be taken naturally, with some ulterior motive, such as playing the card on the table or giving it to some one to hold. A slight turn of the person may bring the hands easily together. The swing may be made in any direction, in or out, up or down, to the right or left, the one hand following or passing the other, but in no case stopping until well separated again.
 
 ## The Bottom Change
+
 In this process the action is much the same, the difference being that the card in the right hand is passed to the bottom of the deck, the right hand carrying off the top card as before.
 
 <center><img class="figure" src="/fig/81.svg" alt="Fig. 81"></center>
@@ -21,6 +23,7 @@ In this process the action is much the same, the difference being that the card 
 Hold the right hand card between the thumb and first and second fingertips, first finger on top. Hold the deck with the thumb and first finger, dropping the other fingers slightly to receive the right-hand card, drawing it back under the deck as the hands separate. The top card is pushed over as before and carried off by the right thumb and first finger. (See Fig. 81.) The swing of the hands is made in the same manner. The only difficulty in this change is getting the card fairly back under the deck with the left fingers.
 
 ## The Palm Change
+
 In this process an entirely different subterfuge is employed, and it is probably the most ingenious ever devised for the purpose.
 
 <center><img class="figure" src="/fig/82.svg" alt="Fig. 82"></center>
@@ -30,6 +33,7 @@ The two cards to be exchanged are held in the right hand by the ends between the
 This change is one of the simplest and easiest feats in the whole range of card sleights, and yet one of the most useful and undetectable. The action should be performed in about the same time and manner that would ordinarily be taken in transferring a card from one hand to the other.
 
 ## The Double Palm Change
+
 This method may be employed to exchange one or several cards. The cards to be exchanged lie in a packet on the table face up. The other cards are secretly palmed face down in the left hand. The left hand now picks up the packet on the table by the sides, between the thumb and second and third fingertips, and transfers the packet to the right hand. As the left hand turns palm up the right hand palms the packet just picked up and seizes the packet in the left palm by the sides, carrying it slowly and openly away, and the left hand is seen empty. (See Fig. 83.)
 
 <center><img class="figure" src="/fig/83.svg" alt="Fig. 83"></center>

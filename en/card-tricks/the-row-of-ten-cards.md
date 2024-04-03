@@ -5,9 +5,11 @@ title: The Row of Ten Cards
 # The Row of Ten Cards
 
 ## In Effect.
+
 The performer shuffles the deck and lays the first ten cards face down in a row on the table. The performer now turns away while any number of the cards are transferred from one end to the other. Then, without having seen the action, or being aided in any manner, the performer immediately turns up one card whose value indicates the number of cards that were transferred; permitting this action to be repeated as often as desired, and determining the number moved each time.
 
 ## Execution.
+
 Arrange ten cards in consecutive order from Ace to Ten, and place on top of deck, the Ten being uppermost. Blind shuffle and lay out the ten cards face down in a row on the table, beginning at the left, so that the Ten is the left end card of the row. Explain to company that any number may be transferred from the right to the left end. As the order must be maintained, it is well to insist that but one card must be moved at a time.
 
 This will preserve the order, and not be likely to impress the company that there is any certain arrangement.

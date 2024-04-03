@@ -2,7 +2,7 @@
 title: Transformations - Two Hands
 ---
 
-# `Transformations - Two Hands`
+# Transformations - Two Hands
 
 [[toc]]
 
@@ -23,6 +23,7 @@ Cleverly executed, this is a very effective sleight, and there is little or no d
 Hold the deck in the left hand, between the thumb and second, third and little fingers, at sides, first fingertip against the back near end, and the back, or top card, the selected card; the wrong card being on the bottom, or placed there and held in full view. To make the transformation bring the right hand over the deck with the four fingertips against the end. Slide or push the selected card with the first fingertip up against the right-hand finger ends, drawing the deck down toward the wrist until it clears the lower end of the selected card, which is pressed into the right palm by the left first finger. (See Fig. 85.) Then slide the deck back to its first position. This sleight may be made in an instant and the action is fully covered.
 
 ## Third Method
+
 Hold the deck in left hand, resting on its side across the third joints of the four fingers, tip of thumb on top side, face to the company. Cover face with the right hand held quite flatly; tilt top side of deck slightly toward right hand; drop left thumb to the back, and push up the top card. As it comes above the side bring the right hand up and back over the left thumb, catching the up-coming card against the side of the hand and palming it as it is carried over, the left thumb aiding the palming by pressing the card home. The left thumb then instantly retakes its position on the top side of the deck. The movement of the right hand is made apparently to show the bottom card. The right hand now again covers the deck for an instant, leaving the palmed card there.
 
 Palming the back card in this manner may be done very rapidly, but a slow movement is satisfactory.
@@ -34,6 +35,7 @@ Palming the back card in this manner may be done very rapidly, but a slow moveme
 The action of this transformation is identical with the [Third Method](./transformations-two-hands#third-method), but the first and little fingers are held against the ends of the deck close to the lower corners, the thumb and second and third fingers at the top and bottom sides as before. In this position the deck is held much more firmly, and it becomes easier for the left thumb to push up one card at a time, the fingers at the ends restraining the other cards. The right hand performs its part as in the [Third Method](./transformations-two-hands#third-method). The improvement is our own. (See Fig. 86.)
 
 ## Fifth Method
+
 Hold the deck in the left hand, thumb and three fingers at opposite sides, first finger against end. Cover the deck with the right hand but run the right thumb underneath. Now draw out the under card with the right thumb, palming it, and again cover the deck, leaving the palmed card on top.
 
 ## Sixth Method

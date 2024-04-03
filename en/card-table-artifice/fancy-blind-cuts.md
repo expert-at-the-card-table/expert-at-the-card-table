@@ -6,7 +6,6 @@ title: Fancy Blind Cuts
 
 [[toc]]
 
-
 The next blind described is in common use among advantage players, and while it has an excellent appearance to the uninitiated, we consider it far inferior to [Cut 3](./blind-cuts#to-retain-the-top-stock) and [Cut 4](./blind-cuts#to-retain-the-bottom-stock) as a card table ruse. The principal objection is that, once known as a blind, it can never be worked again, as the action is showy and easily recognized.
 
 ## I. To Retain the Complete Stock

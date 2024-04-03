@@ -8,7 +8,6 @@ title: Transformations - One Hand
 
 ## First Method
 
-
 Hold the deck in the left hand, the thumb well extended across the face, first finger at end, second and little fingers at side and third finger curled in as far as possible underneath. Grip the top card with the thumb and draw it back, tilting up the deck with the third finger until the top card clears the side (see Fig. 89.), then press the top card down between the curled-up finger and deck by bringing the thumb again to its original position across top. (See Fig. 90.) The third and little finger ends steady the pack as it is tilted upward, but the first finger takes no part in the action. The top card must be gripped well into the root of the thumb and drawn back as far as possible as the deck is being tilted up.
 
 <center><img class="figure" src="/fig/89.svg" alt="Fig. 89"></center>

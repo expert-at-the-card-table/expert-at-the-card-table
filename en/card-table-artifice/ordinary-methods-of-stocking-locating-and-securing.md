@@ -4,7 +4,6 @@ title: Ordinary Methods Of Stocking, Locating And Securing
 
 # Ordinary Methods Of Stocking, Locating And Securing
 
-
 The most ordinary mode of stocking consists in arranging the cards as discreetly as possible while taking tricks, or making the discard, or while gathering up for the deal. There is no sleight of hand in this. A player, if he keeps his wits about him, finds many opportunities during a sitting of prearranging to some extent for his deal. With the aid of a partner of course the possibilities are doubled. But the general understanding is that the whole deck must be tampered with before the shuffle begins. If dalliance with the deck is allowed–and it is amazing how much of that sort of thing is permitted in some games–a practiced operator can run up one or two hands with incredible rapidity, and his actions will appear as mere trifling.
 
 <center><img class="figure" src="/fig/28.svg" alt="Fig. 28"></center>
