@@ -1,5 +1,6 @@
 ---
 title: The Invisible Flight
+description: A card is selected by the company. The performer places it on the table to the right. Another card is selected and performer places it on table to the left. The first drawn card is now placed on top of the deck, which was Lying on the table, and the two selected cards are commanded to change places and found to have done so.
 ---
 
 # The Invisible Flight

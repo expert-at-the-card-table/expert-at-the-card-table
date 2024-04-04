@@ -1,5 +1,6 @@
 ---
 title: The Divining Rod
+description: A card is freely selected by the company and replaced in the pack, which is thoroughly shuffled. The performer is now blindfolded, shuffles the cards in this condition, then spreads them face down over the table, poises a pen-knife over the mass, and suddenly pierces the selected card through with the open blade.
 ---
 
 # The Divining Rod

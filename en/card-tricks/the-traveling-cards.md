@@ -1,5 +1,6 @@
 ---
 title: The Traveling Cards
+description: A card is selected and replaced in the deck, which is then thoroughly shuffled. Performer now causes the cards to fly up his sleeve, one, two, or several at a time, producing them from the shoulder. The selected card is called upon to leave the deck at the company’s desire, and the operation is continued until the last several cards, which are noted, disappear from the hand and are slowly produced from the shoulder.
 ---
 
 # The Traveling Cards

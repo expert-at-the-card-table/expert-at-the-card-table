@@ -1,5 +1,6 @@
 ---
 title: The Row of Ten Cards
+description: The performer shuffles the deck and lays the first ten cards face down in a row on the table. The performer now turns away while any number of the cards are transferred from one end to the other. Then, without having seen the action, or being aided in any manner, the performer immediately turns up one card whose value indicates the number of cards that were transferred; permitting this action to be repeated as often as desired, and determining the number moved each time.
 ---
 
 # The Row of Ten Cards

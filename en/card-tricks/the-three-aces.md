@@ -1,5 +1,6 @@
 ---
 title: The Three Aces
+description: The Ace of Diamonds, Ace of Clubs and Ace of Spades are shown to the company and laid face down on the table. Then one is picked up and inserted in the middle of the deck, another is placed on the bottom, and the third is placed on the top. A single true cut is now made and the three Aces are found together.
 ---
 
 # The Three Aces

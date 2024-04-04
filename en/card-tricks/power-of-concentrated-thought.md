@@ -1,5 +1,6 @@
 ---
 title: Power of Concentrated Thought
+description: A spectator is requested to think of a card. Performer now lays deck on the table and requests another spectator to think of a number. Both spectators are now requested to whisper the name and number to each other, and mentally command the card thought of to take its position in the deck at the number thought of. The performer, who has not been near the deck in the interim, now requests the name and number, and permits a spectator to take the deck in hand and ascertain for the company that the silent injunction has been obeyed.
 ---
 
 # Power of Concentrated Thought

@@ -1,5 +1,6 @@
 ---
 title: The Card and Hat
+description: A borrowed hat is placed upon the table A card is now freely selected and given to a second spectator to hold. Attention is now drawn to the hat, which is shown to be empty, and it is again placed on the table, but crown up. The selected card is then restored to the deck; by the spectator, who is permitted to take the deck in his own hands. The performer now exercises very remarkable powers by first determining the name of the selected card, and then causing it to wing an invisible flight from the deck to a position beneath the hat on the table, where it is found by a spectator.
 ---
 
 # The Card and Hat

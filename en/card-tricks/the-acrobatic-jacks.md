@@ -1,5 +1,6 @@
 ---
 title: The Acrobatic Jacks
+description: The Jacks are placed by the company at top, bottom, and middle of the deck, and keep constantly changing positions in most remarkable manner.
 ---
 
 # The Acrobatic Jacks

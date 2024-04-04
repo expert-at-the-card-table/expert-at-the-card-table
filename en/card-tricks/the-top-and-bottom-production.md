@@ -1,5 +1,6 @@
 ---
 title: The Top and Bottom Production
+description: Four persons freely select two cards each. All are restored to the deck, which is thoroughly shuffled. The top and bottom cards are now shown not to be any of those selected. The performer then causes the several pairs to instantly appear at top and bottom as called for.
 ---
 
 # The Top and Bottom Production

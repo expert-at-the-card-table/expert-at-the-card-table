@@ -1,5 +1,6 @@
 ---
 title: The Acme of Control
+description: A spectator selects two cards. Then takes the deck in his own hands, inserts the cards himself, shuffles to any extent. and returns deck to performer who produces the selected cards instantly.
 ---
 
 # The Acme of Control

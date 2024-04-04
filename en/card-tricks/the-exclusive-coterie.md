@@ -1,5 +1,6 @@
 ---
 title: The Exclusive Coterie
+description: The four Queens are selected and laid face down in a row on the table. Three indifferent cards are placed on each Queen. Now the company selects one of the four packets, and it is found to consist of the four Queens only.
 ---
 
 # The Exclusive Coterie

@@ -1,5 +1,6 @@
 ---
 title: The Card and Handkerchief
+description: A card is freely selected, restored to the deck and thoroughly shuffled. The deck is now wrapped up in a borrowed handkerchief, which is held suspended by the corners, and upon command the selected card is seen to slowly project itself through the handkerchief and flutter to the floor.
 ---
 
 # The Card and Handkerchief
