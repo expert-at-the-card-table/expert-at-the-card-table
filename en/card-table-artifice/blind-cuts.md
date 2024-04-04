@@ -6,9 +6,9 @@ title: Blind Cuts
 
 [[toc]]
 
-The blind cut is a natural sequence to the blind shuffle or riffle. As the cards are cut in almost all games, there would be little advantage derived from clever shuffling, were the order to be subsequently disturbed in cutting. The able card handler with a player on his right to blind cut, has the game well in hand. Yet though the advantages are greatly increased by the assistance of an ally, the reader will learn how it is quite possible to play alone and still have a very tolerable percentage of the chances in one’s favor. Both hands are invariably used to make a blind cut. The first described is an excellent one for retaining either the top or bottom stock and is in common use among professional players.
+The blind cut is a natural sequence to the [blind shuffle](./erdnase-system-of-blind-shuffles/blind-shuffles) or [riffle](./blind-riffles). As the cards are cut in almost all games, there would be little advantage derived from clever shuffling, were the order to be subsequently disturbed in cutting. The able card handler with a player on his right to blind cut, has the game well in hand. Yet though the advantages are greatly increased by the assistance of an ally, the reader will learn how it is quite possible to play alone and still have a very tolerable percentage of the chances in one’s favor. Both hands are invariably used to make a blind cut. The first described is an excellent one for retaining either the top or bottom stock and is in common use among professional players.
 
-## To Retain Bottom Stock - Top Losing One Card
+## To Retain Bottom Stock - Top Losing One Card {#to-retain-bottom-stock-top-losing-one-card}
 
 Seize the deck with left hand at sides, near end, between second finger and thumb, the first finger tip pressing on top. Seize the upper portion of deck with the right hand, at sides, near end, between the second finger and thumb. Raise the deck slightly with both hands and pull out the upper portion with the right hand, but retain the top card in the left hand by pressing on it with the left first finger tip. (See Fig. 11.) Immediately drop the left-hand packet on the table and bring the right-hand packet down on top with a slight swing, and square up.
 

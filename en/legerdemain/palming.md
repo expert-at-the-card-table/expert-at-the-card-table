@@ -4,7 +4,7 @@ title: Palming
 
 # Palming
 
-In addition to the methods [given in the first part](../card-table-artifice/erdnase-system-of-palming.html) of our book, which we consider the best for general purposes, we shall describe several processes that may be employed advantageously under special circumstances.
+In addition to the methods [given in the first part](../card-table-artifice/erdnase-system-of-palming) of our book, which we consider the best for general purposes, we shall describe several processes that may be employed advantageously under special circumstances.
 
 The top cards may be palmed apparently without touching the deck in the following manner: Hold the deck across the left palm, the little finger well inserted under the cards to be palmed, the first, second and third fingers holding the cards firmly in place. Now move the right hand, through some natural motive, over the left, and as it passes within one inch or two straighten out the left-hand fingers, forcing the cards up into the right palm with the little finger, which is under them. The right hand either continues its movement as it slightly closes over the palmed cards or else seizes the deck in a manner to expose it fully, and the left hand makes some gesture or natural movement.
 
