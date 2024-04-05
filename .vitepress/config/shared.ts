@@ -19,6 +19,7 @@ export const shared = defineConfig({
         ['meta', {name: 'author', content: 'S.W. Erdnase'}],
         ['meta', {name: 'copyright', content: 'COPYRIGHT, 1902, BY S.W. ERDNASE'}],
         ['meta', {name: 'theme-color', content: '#22863A'}],
+        ['meta', {name: 'color-scheme', content: 'light dark'}],
         ['meta', {name: 'applicable-device', content: 'pc,mobile'}],
         // 预览部署仍由 robots.ts 生成的 robots.txt（Disallow: /）禁止索引，其优先级高于本 meta
         ['meta', {name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1'}],
