@@ -43,3 +43,17 @@ features:
 ---
 
 Embracing the whole Calendar of Sleights that are Employed by the Gambler and Conjurer, describing with detail and illustration every known expedient, maneuver and stratagem of the Expert Card Handler, with over one hundred drawings from life by M. D. Smith
+
+::: center
+**COPYRIGHT, 1902,**
+
+**BY S.W. ERDNASE**
+
+ENTERED AT STATIONERS' HALL, LONDON
+
+Entered according to the Act of the
+Parliament of Canada in the year
+One Thousand Nine Hundred and Two,
+by S. W. Erdnase, in the Office of the
+Minister of Agriculture.
+:::
